@@ -183,7 +183,9 @@ before any book is created — pdflipbook.js will detect and reuse it:
 
 ## Demo
 
-`demo.html` shows the component with a bundled sample booklet
+A live demo runs at **https://symplenz.github.io/PDFlipbook/**.
+
+`index.html` shows the component with a bundled sample booklet
 (`sample.pdf`) and lets you drag-and-drop your own PDF onto the page.
 
 `pdflipbook-demo-standalone.html` is the same demo as a single self-contained
